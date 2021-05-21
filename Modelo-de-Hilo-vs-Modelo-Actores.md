@@ -36,5 +36,10 @@ Un hilo es una "secuencia de actividad", independiente de objetos específicos. 
 Mientras que un actor trata sobre un objeto específico que "posee" su propia "secuencia de actividad". Pero tenga en cuenta que esta secuencia de actores no es necesariamente un hilo. ¡De lo contrario!
 Mirando esto desde el lado de la implementación, se podría usar un hilo para manejar muchos objetos de actor.
 
+### BIBLIOGRAFIA
+* Tomado de: 
+* http://profesores.elo.utfsm.cl/~agv/elo330/2s10/lectures/Java/threads/JavaThreads.html#:~:text=En%20Java%20un%20hilo%20es,algo%20similar%20a%20exec().
+* https://www.infor.uva.es/~fdiaz/sd/doc/hilos
+* https://www.genbeta.com/desarrollo/manejar-la-concurrencia-con-actores
 
 
